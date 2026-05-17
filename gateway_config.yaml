@@ -1,0 +1,4 @@
+rule_threshold: 0.4
+semantic_threshold: 0.5
+pii_weight: 0.2
+block_threshold: 0.7
